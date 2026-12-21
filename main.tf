@@ -11,7 +11,7 @@ terraform {
   backend "s3" {
     bucket       = "tf-state-awscli1"
     key          = "GithubActions/state"
-    region       = "us-east-2"
+    region       = "us-west-2"
     use_lockfile = true
     encrypt      = true
   }
